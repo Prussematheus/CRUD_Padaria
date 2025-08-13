@@ -1,3 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Usuários</title>
+    <style>
+        body {
+            background-color: #f0f8ff; /* Azul claro */
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+<?php
+// ... seu código PHP aqui ...
+?>
+</body>
+</html>
+
+
+
 <?php
 include("conexao.php");
 
