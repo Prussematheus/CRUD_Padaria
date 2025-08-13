@@ -2,7 +2,7 @@ create database crud_system;
 
 use crud_system;
 
-create table user (
+create table usuario (
     id int auto_increment primary key,
     name VARCHAR (100) not null,
     email VARCHAR(150)

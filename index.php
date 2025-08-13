@@ -1,7 +1,7 @@
 <?php
 include("conexao.php");
 
-$sql = "SELECT * FROM usuarios";
+$sql = "SELECT * FROM usuario";
 $resultado = mysqli_query($conn, $sql);
 
 echo "<h1>Lista de Usuários</h1>";
