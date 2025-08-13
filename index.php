@@ -19,3 +19,5 @@ if (mysqli_num_rows($resultado) > 0) {
 }
 ?>
 <a href='cadastrar.php'>Cadastrar novo</a>
+
+<!-- Aqui o link do CSS -->
